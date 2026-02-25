@@ -34,7 +34,7 @@ const Home = () => {
         <div className="relative z-10 flex flex-col items-center justify-center text-center px-6 md:px-12 w-full max-w-5xl">
           <Badge variant="outline" className="mb-6 md:mb-8 font-mono tracking-widest uppercase text-[10px] md:text-xs border-indigo-500/30 bg-indigo-500/10 text-indigo-400 backdrop-blur-md px-4 py-1.5 flex items-center">
             <span className="w-2 h-2 rounded-full bg-emerald-500 mr-2 md:mr-3 animate-pulse" />
-            Daemon_Docs // Knowledge Architecture [v3.0.0]
+            ByteAtlas // Knowledge Architecture [v3.0.0]
           </Badge>
           
           <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-[1000] tracking-tighter uppercase leading-[0.9] text-white/90 mb-6 drop-shadow-lg">

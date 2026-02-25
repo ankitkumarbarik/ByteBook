@@ -203,7 +203,7 @@ const user1 = new User("Alice");`}</pre>
                <div className="grid grid-cols-1 md:grid-cols-2">
                  <div className="p-6 border-b md:border-b-0 md:border-r border-white/10">
                    <pre className="font-mono text-xs">{`const obj = {
-  name: "Daemon",
+  name: "ByteAtlas",
   regularFunc: function() {
     console.log(this.name);
     
@@ -287,7 +287,7 @@ unbound(); // Execution`}</pre>
             <TabsContent value="loop" className="animate-in fade-in slide-in-from-bottom-2">
               <div className="bg-slate-50 border border-black/10 rounded-xl p-6 text-sm text-slate-700">
                 <ol className="list-decimal pl-5 space-y-4">
-                  <li><strong>Asynchronous Offload:</strong> Synchronous operations (e.g., <code>fetch()</code>, <code>setTimeout</code>) are delegated to external daemon APIs, decoupling their execution latency from the main V8 thread.</li>
+                  <li><strong>Asynchronous Offload:</strong> Synchronous operations (e.g., <code>fetch()</code>, <code>setTimeout</code>) are delegated to external byteatlas APIs, decoupling their execution latency from the main V8 thread.</li>
                   <li><strong>Callback Queuing:</strong> Upon external resolution, payloads are routed back into designated memory queues:
                     <ul className="list-disc pl-5 mt-2 space-y-1">
                        <li>DOM Events / Timers queue into the <strong>Macrotask Queue</strong>.</li>
